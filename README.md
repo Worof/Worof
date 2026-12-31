@@ -1,187 +1,156 @@
-<!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Worof%20Ahmed&fontSize=62&fontAlignY=36&animation=fadeIn&desc=AI%20Content%20Team%20Lead%20%7C%20Marketing%20Data%20Scientist%20%7C%20Marketing%20Engineer&descSize=18&descAlignY=58" width="100%" alt="Worof Ahmed banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101a2e,55:1f7f86,100:ff7a5c&height=210&section=header&text=Worof%20Ahmed&fontSize=58&fontColor=fff6e8&fontAlignY=36&desc=Marketing%20Data%20Scientist%20%C2%B7%20Marketing%20Engineer%20%C2%B7%20AI%20Builder&descSize=17&descAlignY=58" width="100%" alt="Worof Ahmed: Marketing Data Scientist, Marketing Engineer, AI Builder"/>
 
-<a href="https://github.com/Worof">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=760&height=50&lines=Turning+customer+data+into+growth+decisions;Building+RAG+%26+multi-agent+AI+systems;Leading+teams+with+data+%2B+automation;Where+marketing+meets+machine+learning" alt="Typing animation"/>
-</a>
+### I turn marketing questions into data, and data into products people can use.
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Worof's_POV-ff7a5c?style=for-the-badge&logo=vercel&logoColor=white)](https://worofspov.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/worof-ahmed-%F0%9F%8D%89-a8301b215/)
+[![Email](https://img.shields.io/badge/Email-101a2e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:worofyousef@gmail.com)
+[![Newsletter](https://img.shields.io/badge/Newsletter-1f7f86?style=for-the-badge&logo=rss&logoColor=white)](https://worofspov.vercel.app/pov)
 
-<img src="https://komarev.com/ghpvc/?username=Worof&label=Profile+views&color=0e75b6&style=flat-square" alt="Profile views"/>
-<img src="https://img.shields.io/badge/Based%20in-Egypt%20🇪🇬-1f2937?style=flat-square" alt="Location"/>
-<img src="https://img.shields.io/badge/Open%20to-Data%20%26%20AI%20roles-22c55e?style=flat-square" alt="Open to work"/>
+![Based in Egypt](https://img.shields.io/badge/Based_in-Egypt-101a2e?style=flat-square)
+![Open to data and AI roles](https://img.shields.io/badge/Open_to-Data_%26_AI_roles-22c55e?style=flat-square)
+![Arabic and English](https://img.shields.io/badge/Arabic_(native)-English_(professional)-3fc1c9?style=flat-square)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Worof.Worof)
 
 </div>
 
----
+## 👋 About me
 
-## 👋 Who I Am
+A computer engineer who writes, leads creative teams and builds AI.
 
-I sit at the intersection of **marketing, data, and AI engineering**. With a computer engineering background, I lead content teams and build the data and automation systems behind modern marketing: segmentation models, RAG assistants, and multi-agent workflows that turn effort into measurable growth.
+- 👥 **Led a content team of 3–5 across 200+ e-commerce brands**, using performance data to guide messaging, channels and AI tools
+- 📊 **Marketing data science:** segmentation, clustering, marketing mix modelling, and findings reported honestly, negative ones included
+- 🤖 **AI products:** agents, RAG assistants and bilingual Arabic/English apps
 
-- 👥 **AI Content Team Lead:** led a team of 3–5 across **200+ e-commerce brands**, using performance data to guide messaging, channel allocation, and AI tool selection
-- 📊 **Marketing Data Scientist:** RFM / RFM-D segmentation, clustering, and statistical validation, including rigorously reported negative findings
-- ⚙️ **Marketing Engineer:** automating analytics, reporting, and campaign workflows with Python and AI agents
-- 🤖 **AI Practitioner:** LLMs, RAG, and multi-agent orchestration, built to run locally with zero paid API cost
-
-> *"Learning, building, and deploying, one model at a time."*
-
----
-
-## 🔨 What I'm Building
-
-I'm focused on **intelligent, agent-driven systems** that automate the repetitive parts of marketing and data work: retrieving data, reasoning over it with LLMs, and acting on it automatically. The goal is simple: **less manual effort, faster decisions, and growth that scales.**
-
----
-
-## 📂 Featured Projects
+## 🚀 Live products: try them now
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☕ Hadota: AI Barista App</h3>
-      <p>An animated Egyptian <i>qahwagi</i> AI barista that recommends a custom coffee blend and brewing recipe based on the user's taste. Arabic-first (RTL) with voice, captions, and lip-synced character animation.</p>
-      <p><img src="https://img.shields.io/badge/AI%20Agent-Conversational-8b5cf6?style=flat-square"/> <img src="https://img.shields.io/badge/Arabic%20ar--EG-RTL-0ea5e9?style=flat-square"/> <img src="https://img.shields.io/badge/Voice%20%2B%20Animation-f59e0b?style=flat-square"/></p>
-      <a href="https://github.com/Worof/Hadota-AI-Barista-App.git"><b>View repository →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏆 Fahman: Arabic Early-Reading AI Tutor</h3>
-      <p>Arabic-first Socratic reading tutor for ages 6–9 that never reads the word for the child. Led the model architecture and the business case. <b>Ranked 16th of 139 teams</b> at IMPACT ECU 2026.</p>
-      <p><img src="https://img.shields.io/badge/LLM-NileChat--4B-8b5cf6?style=flat-square"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/></p>
-      <a href="https://github.com/albaraahegaz/Fahman"><b>View repository →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎮 GTA V Multi-Agent AI Analytics System</h3>
-      <p>Orchestrated agents (Retrieval, Schema, Analysis, Action) that ingest sales data plus live FX and Wikipedia APIs, then autonomously deliver a bilingual (EN/AR) PDF report, a live dashboard, and an emailed summary. Zero paid LLM calls, with z-score anomaly detection and an evaluation harness.</p>
-      <p><img src="https://img.shields.io/badge/Multi--Agent-8b5cf6?style=flat-square"/> <img src="https://img.shields.io/badge/Local%20LLM-0ea5e9?style=flat-square"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/></p>
-      <a href="https://github.com/Worof/-GTA-V-Worldwide-Sales-Multi-Agent-AI-System.git"><b>View repository →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💬 Marketing Knowledge Assistant (RAG)</h3>
-      <p>Local, API-key-free RAG chatbot answering segmentation, churn-risk, and campaign strategy questions over a strategy PDF and an RFM-segmented dataset of 4,338 customers. Conversational memory, similarity-threshold refusal, and source citations to prevent hallucination.</p>
-      <p><img src="https://img.shields.io/badge/RAG-FAISS-8b5cf6?style=flat-square"/> <img src="https://img.shields.io/badge/Qwen2.5-1.5B-0ea5e9?style=flat-square"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/></p>
-      <a href="https://github.com/Worof/Marketing-Assistant"><b>View repository →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧮 RFM-Classifier: Customer Segmentation</h3>
-      <p>End-to-end RFM pipeline on the UCI Online Retail dataset. Compared <b>5 clustering algorithms and 7 classifiers</b>, then packaged the winner as an installable Python CLI. Replicated RFM-D and honestly reported no meaningful gain over classic RFM.</p>
-      <p><img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/Python%20CLI-3776AB?style=flat-square&logo=python&logoColor=white"/></p>
-      <a href="https://github.com/Worof/RFM-Classifier"><b>View repository →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📐 RFMD-Clustering-Model: Loyalty Replication</h3>
-      <p>Independent replication of Seetha &amp; Thakar (2019): weighted RFMD clustering with AHP weights computed from scratch (Consistency Ratio 0.018) and a non-circular, time-based holdout to avoid label leakage. A rigorously validated negative finding.</p>
-      <p><img src="https://img.shields.io/badge/AHP-Eigenvector-8b5cf6?style=flat-square"/> <img src="https://img.shields.io/badge/KNN%20%7C%20Decision%20Tree-0ea5e9?style=flat-square"/></p>
-      <a href="https://github.com/Worof/RFMD-Clustering-Model"><b>View repository →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎯 Customer Segmentation: RFM Analysis</h3>
-      <p>Classic RFM analysis segmenting customers into actionable marketing groups (Champions, Loyal Customers, At Risk, Can't Lose) to support retention and personalized marketing strategy.</p>
-      <p><img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/Segmentation-22c55e?style=flat-square"/></p>
-      <a href="https://github.com/Worof/Customer-Segmentation-RFM-Analysis"><b>View repository →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 Data Science for Marketing: Coursework</h3>
-      <p>Applied work in marketing statistical analysis, regression modeling, machine learning for targeted marketing, and time-based / Bayesian decision models, documented on GitHub.</p>
-      <p><img src="https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white"/> <img src="https://img.shields.io/badge/In%20progress-f59e0b?style=flat-square"/></p>
-      <a href="https://github.com/Worof/Data-Science-for-Marketing-Specialization"><b>View repository →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🦾 RealitySimSuit: Graduation Project (2024)</h3>
-      <p>Body-support exoskeleton developed for educational use in rehabilitation and training, at Kafr El-Sheikh University.</p>
-      <a href="https://dev.azure.com/Reality-SimSuits/Reality-SimSuit1"><b>View project →</b></a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☕ [Hadota](https://hadota-ai-barista-app-orcb.vercel.app/)
+<img src="https://raw.githubusercontent.com/Worof/Hadota-AI-Barista-App/main/docs/readme/hero.svg" width="100%" alt="Hadota, an Egyptian barista app"/>
+
+An Egyptian Arabic barista that gives you a full coffee recipe, brews with you and adjusts from your ratings. Installable, works offline, 474 automatic checks.
+
+`JavaScript` `Supabase` `PWA` `LinUCB`
+
+**[Try it](https://hadota-ai-barista-app-orcb.vercel.app/)** · [Code](https://github.com/Worof/Hadota-AI-Barista-App)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 [hbnb](https://worof-hbnb.vercel.app)
+<img src="https://raw.githubusercontent.com/Worof/AirBnB_clone/main/docs/readme/hero.svg" width="100%" alt="hbnb, a booking site for short stays"/>
+
+A booking site with an assistant that prepares actions and waits for your confirmation, plus a five-agent trip planner. 261 automatic tests.
+
+`Python` `Flask` `Postgres` `AI agents`
+
+**[Try it](https://worof-hbnb.vercel.app)** · [Code](https://github.com/Worof/AirBnB_clone)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌊 [Worof's POV](https://worofspov.vercel.app)
+<img src="https://raw.githubusercontent.com/Worof/worofspov/main/docs/readme/home.gif" width="100%" alt="The portfolio's home scene by the Nile"/>
+
+My portfolio, built like a small game by the Nile, in English and Arabic, with an assistant that answers questions about my work.
+
+`Next.js` `TypeScript` `three.js` `Gemini`
+
+**[Visit](https://worofspov.vercel.app)** · [Code](https://github.com/Worof/worofspov)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌙 [مَدار · Madar](https://worof.github.io/planner/)
+<div align="center"><img src="https://raw.githubusercontent.com/Worof/Worof.github.io/main/planner/assets/demo.gif" width="52%" alt="Ticking off tasks in Madar while the daily score rises"/></div>
+
+An Arabic planner for prayers, azkar, Quran and goals, with one daily score. No account, and your data stays on your device.
+
+`JavaScript` `PWA` `Offline-first`
+
+**[Open it](https://worof.github.io/planner/#demo)** · [Code](https://github.com/Worof/Worof.github.io)
+
+</td>
+</tr>
 </table>
 
----
+## 📈 Marketing data science
 
-## 💼 Experience
+| Project | What it does |
+|---|---|
+| **[MMM Toolkit](https://github.com/Worof/MMM-Toolkit)** | Bayesian marketing mix modelling: channel contribution, uncertainty and constrained budget allocation, with a dashboard and API |
+| **[RFM Classifier](https://github.com/Worof/RFM-Classifier)** | Customer segmentation on UCI Online Retail: 5 clustering algorithms and 7 classifiers compared, winner packaged as a Python CLI |
+| **[RFMD Replication](https://github.com/Worof/RFMD-Clustering-Model)** | Independent replication of Seetha & Thakar (2019) with a time-based holdout, reporting a validated negative finding |
+| **[CareerSignal](https://github.com/Worof/career-signal)** ([live](https://career-signal-nine.vercel.app)) | Measures whether your LinkedIn content reaches the people you want it to reach |
 
-| Role | Where | Focus |
-|---|---|---|
-| **AI Agent Trainee** | Digital HUB (D-HUB), Cairo | Applied AI agent design and deployment |
-| **AI Content Team Lead** | Kwefi.com | Led 3–5 people across 200+ e-commerce brands, directed AI tool selection and workflow automation |
----
+## 🤖 AI and automation
 
-## 🎓 Education & Certifications
+| Project | What it does |
+|---|---|
+| **[Multi-agent sales analytics](https://github.com/Worof/-GTA-V-Worldwide-Sales-Multi-Agent-AI-System)** | Four agents turn sales data into a bilingual PDF report, a dashboard and an emailed summary, with no paid LLM calls |
+| **[Marketing Knowledge Assistant](https://github.com/Worof/Marketing-Assistant)** | Local RAG chatbot over a strategy document and 4,338 segmented customers, with source citations |
+| **[Fahman](https://github.com/albaraahegaz/Fahman)** | Arabic reading tutor for ages 6–9. I led the model architecture and business case. **16th of 139 teams**, IMPACT ECU 2026 |
+| **[Auto Toolkit](https://github.com/Worof/Python-Automation-Toolkit)** ([download](https://github.com/Worof/Python-Automation-Toolkit/releases/latest)) | Sixteen everyday file tools in one bilingual desktop app; your files stay on your computer |
 
-- 🎓 **B.Sc. Computer and Control Systems Engineering**, Kafr El-Sheikh University (Very Good with Honours, 2024)
-- 📈 Data Science for Marketing (Coursera / University of Colorado), Marketing Data Science and Data Science for Marketing Analytics (Udemy)
-- ☁️ AWS: Becoming a Machine Learning Engineer (Manara), AWS AI Practitioner Challenge (Udacity)
-- 🤖 AI Programming with Python Nanodegree (Udacity), Huawei ICT HCIA-AI (NTI)
-
----
-
-## 🛠️ Tech Stack
+## 🛠️ Toolbox
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy,aws,fastapi,nextjs,js,html,css,git,github,vscode&perline=8" alt="Skills"/>
+<img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow,fastapi,flask,js,ts,react,nextjs,threejs,postgres,supabase,aws,docker,git&perline=8" alt="Python, scikit-learn, PyTorch, TensorFlow, FastAPI, Flask, JavaScript, TypeScript, React, Next.js, three.js, Postgres, Supabase, AWS, Docker, Git"/>
 
 </div>
 
 | | |
 |---|---|
-| **AI / ML** | NLP · LLMs · RAG · Multi-Agent Orchestration · CNNs · Prompt Engineering |
-| **Frameworks & Tools** | PyTorch · TensorFlow · Keras · LangChain · FAISS · Hugging Face · Ollama · Streamlit · FastAPI · Gradio · AWS SageMaker |
-| **Data Science** | Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · RFM / RFM-D · Clustering · Statistical Validation |
-| **Marketing Engineering** | Marketing analytics · Segmentation · Automation · Google Ads · Ahrefs · Growth systems · Team leadership |
+| **AI** | LLMs · RAG · multi-agent orchestration · NLP · CNNs · LangChain · FAISS · Hugging Face · Ollama |
+| **Data** | Pandas · NumPy · RFM / RFM-D · clustering · Bayesian MMM · statistical validation |
+| **Marketing** | Analytics · segmentation · automation · Google Ads · Ahrefs · content leadership |
 
----
+## 💼 Experience and education
 
-## 📊 GitHub Stats
+| | |
+|---|---|
+| **AI Agent Trainee** | Digital HUB (D-HUB), Cairo |
+| **AI Content Team Lead** | Kwefi.com: led 3–5 people across 200+ e-commerce brands |
+| **B.Sc. Computer and Control Systems Engineering** | Kafr El-Sheikh University, Very Good with Honours, 2024 |
+| **Graduation project** | [RealitySimSuit](https://dev.azure.com/Reality-SimSuits/Reality-SimSuit1), a body-support exoskeleton for rehabilitation training |
+
+<details>
+<summary><b>Certifications and courses</b></summary>
+
+- Data Science for Marketing, Coursera / University of Colorado ([in progress](https://github.com/Worof/Data-Science-for-Marketing-Specialization))
+- Marketing Data Science, and Data Science for Marketing Analytics, Udemy
+- AWS: Becoming a Machine Learning Engineer (Manara), AWS AI Practitioner Challenge (Udacity)
+- AI Programming with Python Nanodegree (Udacity), Huawei HCIA-AI (NTI)
+
+</details>
+
+## 📊 GitHub activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Worof&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Worof&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img width="49%" src="assets/stats.svg" alt="GitHub totals"/>
+<img width="49%" src="assets/languages.svg" alt="Main language of each original repository"/>
 
-<br/>
+<img src="https://streak-stats.demolab.com?user=Worof&background=101a2e&ring=ff7a5c&fire=ff7a5c&currStreakLabel=ff8a6b&sideLabels=b8c2d9&dates=7f8bab&currStreakNum=fff6e8&sideNums=fff6e8&hide_border=true" alt="Contribution streak"/>
 
-<img src="https://streak-stats.demolab.com?user=Worof&theme=tokyonight&hide_border=true" alt="Streak"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Worof&bg_color=101a2e&color=b8c2d9&line=3fc1c9&point=ff7a5c&area=true&area_color=1f7f86&hide_border=true" alt="Contribution graph for the last month"/>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Worof&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27&color=70a5fd&line=bb9af7&point=ffffff" width="95%" alt="Contribution activity"/>
+<img width="100%" src="https://raw.githubusercontent.com/Worof/Worof/output/snake.svg" alt="A snake eating the contribution calendar"/>
 
 </div>
 
-<!-- Optional animated snake: set up the workflow from my earlier message, then uncomment -->
-<!--
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Worof/Worof/output/github-snake-dark.svg" alt="Snake animation"/>
-</div>
--->
-
----
-
-## 🌐 Languages
-
-🇪🇬 **Arabic** (Native) · 🇬🇧 **English** (Professional)
-
----
-
-## 📫 Let's Connect
-
 <div align="center">
 
-<a href="https://www.linkedin.com/in/worof-ahmed-%F0%9F%8D%89-a8301b215/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:worofyousef@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Worof"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+**Have a marketing or data problem? [Let's talk](https://worofspov.vercel.app/services).**
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101a2e,55:1f7f86,100:ff7a5c&height=110&section=footer" width="100%" alt=""/>
 
 </div>
